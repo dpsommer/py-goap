@@ -7,9 +7,9 @@ name = "goap"
 authors = [
   { name = "Duncan Sommerville", email = "duncan.sommerville@gmail.com" },
 ]
-description = "An implementation of event-driven behaviour trees"
+description = "An implementation of goal-oriented action planning"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 classifiers = [
   "Programming Language :: Python :: 3",
   "Operating System :: OS Independent",
@@ -21,6 +21,10 @@ dynamic = ["version"]
 [project.urls]
 Homepage = "https://github.com/dpsommer/py-goap"
 Issues = "https://github.com/dpsommer/py-goap/issues"
+
+[dependency-groups]
+test = ["pytest"]
+dev = [{ include-group = "test" }]
 
 [tool.hatch]
 version.source = "vcs"
